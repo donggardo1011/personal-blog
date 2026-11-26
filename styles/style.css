@@ -82,3 +82,49 @@ figcaption {
     font-size: 0.9rem;
     margin-top: 0.5rem;
 }
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: 0.75rem;
+    border: 1px solid #333333;
+    text-align: left;
+}
+
+th {
+    background-color: #1a1a1a;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.65rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    border: 1px solid #444444;
+    background-color: #1a1a1a;
+    color: #f8fafc;
+    box-sizing: border-box;
+}
+
+button {
+    color: #ffffff;
+    background-color: #2563eb;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius:6px ;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
